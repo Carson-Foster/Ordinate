@@ -1,3 +1,5 @@
+#include <iostream>
+
 // Function to convert an array of chars depicting a real number into a float that stores that number
 // We assume we are given a char array of the desired real number and an unsigned char holding the 
 // number of elements in the array. 
@@ -68,7 +70,13 @@ return return_flt;
 }
 
 
-//
 
+int main() {
 
+float return_float = cstr_to_flt(test_num, expr_len);
+
+std::cout << "Float is: " << return_float << std::endl;
+  
+return 0;
 }
+
