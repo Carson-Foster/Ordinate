@@ -4,7 +4,7 @@
 // We assume we are given a char array of the desired real number and an unsigned char holding the 
 // number of elements in the array. 
 
-char* test_num = "452.78" // An arbitrary test number
+char* test_num = "452.78"; // An arbitrary test number
 unsigned char expr_len = 6;
 
 float cstr_to_flt(char* num, unsigned char num_len) {
@@ -50,6 +50,7 @@ for(int i = 0; i < num_len; i++) {
     break;
   
   }
+}
 // This is the float we will return:
 float return_flt = 0.0;
 
@@ -66,9 +67,9 @@ for(int i = 0; i < num_len; i++) {
   }
 }
 
-return return_flt;
+  return return_flt;
+  
 }
-
 
 
 int main() {
