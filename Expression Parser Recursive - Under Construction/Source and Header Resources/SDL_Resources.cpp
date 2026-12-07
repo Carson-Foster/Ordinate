@@ -93,41 +93,13 @@ void SDL_Instance::Qry_Fcn_Cnt()
                 {
                     fcn_cnt_str[0] = 0;
                 }
-                else if (event.key.key == SDLK_1 || event.key.key == SDLK_KP_1)
+                else if (event.key.key >= SDLK_1 && event.key.key <= SDLK_9)    // Set char to the number key entered on the keyboard
                 {
-                    fcn_cnt_str[0] = '1';
+                    fcn_cnt_str[0] = event.key.key - SDLK_0 + '0';
                 }
-                else if (event.key.key == SDLK_2 || event.key.key == SDLK_KP_2)
+                else if (event.key.key >= SDLK_KP_1 && event.key.key <= SDLK_KP_9)  // Set char to the number key entered on the number keypad
                 {
-                    fcn_cnt_str[0] = '2';
-                }
-                else if (event.key.key == SDLK_3 || event.key.key == SDLK_KP_3)
-                {
-                    fcn_cnt_str[0] = '3';
-                }
-                else if (event.key.key == SDLK_4 || event.key.key == SDLK_KP_4)
-                {
-                    fcn_cnt_str[0] = '4';
-                }
-                else if (event.key.key == SDLK_5 || event.key.key == SDLK_KP_5)
-                {
-                    fcn_cnt_str[0] = '5';
-                }
-                else if (event.key.key == SDLK_6 || event.key.key == SDLK_KP_6)
-                {
-                    fcn_cnt_str[0] = '6';
-                }
-                else if (event.key.key == SDLK_7 || event.key.key == SDLK_KP_7)
-                {
-                    fcn_cnt_str[0] = '7';
-                }
-                else if (event.key.key == SDLK_8 || event.key.key == SDLK_KP_8)
-                {
-                    fcn_cnt_str[0] = '8';
-                }
-                else if (event.key.key == SDLK_9 || event.key.key == SDLK_KP_9)
-                {
-                    fcn_cnt_str[0] = '9';
+                    fcn_cnt_str[0] = event.key.key - SDLK_KP_ENTER + '0';
                 }
             }
 
